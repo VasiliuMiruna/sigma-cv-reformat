@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Lager_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+     viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve">
+<style type="text/css">
+    .st0{clip-path:url(#SVGID_4_);fill:#B2241A;}
+</style>
+<g>
+    <defs>
+        <path id="SVGID_1_" d="M30,4.1c-3.7,0-6.8,7.5-7.9,18c-10.5,1.1-18,4.2-18,7.9c0,3.7,7.5,6.8,18,7.9c1.1,10.5,4.2,18,7.9,18
+            c4.6,0,8.3-11.6,8.3-25.9C38.2,15.7,34.4,4.1,30,4.1z"/>
+    </defs>
+    <use xlink:href="#SVGID_1_"  style="overflow:visible;fill:#E31528;"/>
+    <clipPath id="SVGID_2_">
+        <use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+    </clipPath>
+</g>
+<g>
+    <defs>
+        <path id="SVGID_3_" d="M22.1,37.8l15.7-15.7c-2.5-0.2-5.1-0.4-7.9-0.4c-2.7,0-5.4,0.1-7.9,0.4c-0.2,2.5-0.4,5.1-0.4,7.9
+            C21.7,32.7,21.8,35.3,22.1,37.8L22.1,37.8z"/>
+    </defs>
+    <clipPath id="SVGID_4_">
+        <use xlink:href="#SVGID_3_"  style="overflow:visible;"/>
+    </clipPath>
+    <rect x="10" y="10.1" class="st0" width="39.4" height="39.3"/>
+</g>
+<g>
+    <defs>
+        <path id="SVGID_5_" d="M37.8,22.1L22.1,37.8c2.5,0.2,5.1,0.4,7.9,0.4c14.3,0,25.9-3.7,25.9-8.3C55.8,26.3,48.3,23.2,37.8,22.1z"/>
+    </defs>
+    <linearGradient id="SVGID_6_" gradientUnits="userSpaceOnUse" x1="39.9139" y1="36.6522" x2="35.993" y2="23.6641">
+        <stop  offset="3.048780e-04" style="stop-color:#000000;stop-opacity:0.5"/>
+        <stop  offset="0.9997" style="stop-color:#000000;stop-opacity:0"/>
+    </linearGradient>
+    <use xlink:href="#SVGID_5_"  style="overflow:visible;fill:url(#SVGID_6_);"/>
+    <clipPath id="SVGID_7_">
+        <use xlink:href="#SVGID_5_"  style="overflow:visible;"/>
+    </clipPath>
+</g>
+</svg>
